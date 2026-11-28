@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+<title id="title">AI research workflow</title>
+<desc id="desc">A connected workflow from biomedical NLP through knowledge graphs and graph neural networks to explainable AI.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#451126"/><stop offset=".5" stop-color="#4169E1"/><stop offset="1" stop-color="#190B12"/></linearGradient></defs>
+<rect width="1200" height="150" rx="18" fill="#10070C"/>
+<path d="M90 75H1110" stroke="url(#g)" stroke-width="3"/>
+<g fill="#190B12" stroke="#6495ED" stroke-width="2">
+<circle cx="150" cy="75" r="12"/><circle cx="450" cy="75" r="12"/><circle cx="750" cy="75" r="12"/><circle cx="1050" cy="75" r="12"/>
+</g>
+<g fill="#F8F0F3" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" letter-spacing="1">
+<text x="150" y="42">BIOMEDICAL NLP</text><text x="450" y="42">KNOWLEDGE GRAPHS</text><text x="750" y="42">GNN</text><text x="1050" y="42">EXPLAINABLE AI</text>
+</g>
+<g fill="#B8D4FF" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">
+<text x="150" y="112">Clinical text</text><text x="450" y="112">Structured relations</text><text x="750" y="112">Graph learning</text><text x="1050" y="112">Interpretable output</text>
+</g>
+</svg>
