@@ -83,7 +83,7 @@ CHARTA combines biomedical NLP, clinical entity normalization, relation extracti
 | Relation Extraction | F1: 0.671 |
 | Readmission prediction | Test AUROC: 0.8037 |
 
-**Technology:** Python · ClinicalBERT · scispaCy · MeSH · RxNorm · PyTorch · PyTorch Geometric · FastAPI · Docker · Kubernetes
+**Technology:** Python · ClinicalBERT · scispaCy · MeSH · RxNorm · PyTorch · PyTorch Geometric · FastAPI · React · TypeScript · Tailwind CSS · MySQL · Docker
 
 [**View CHARTA repository →**](https://github.com/Deydebjit8/MSc-NLP-Project)
 
