@@ -53,7 +53,7 @@ I like taking a problem from first principles through implementation, evaluation
   </tr>
   <tr>
     <td><strong>Cloud &amp; DevOps</strong></td>
-    <td>AWS · Azure · Docker · Kubernetes · CI/CD · Git · GitHub</td>
+    <td>AWS · Azure · Docker · GitHub Actions (CI) · Git · GitHub</td>
   </tr>
   <tr>
     <td><strong>Tools &amp; Platforms</strong></td>
