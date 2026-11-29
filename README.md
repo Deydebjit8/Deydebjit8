@@ -22,7 +22,7 @@ I like taking a problem from first principles through implementation, evaluation
 - **Development interests:** Python, backend systems, databases, APIs and cloud technologies
 - **Research interest:** explainable AI for clinical text and readmission-risk modelling
 - **Open to:** Software Developer, Software Engineer, AI/ML Engineer, Cloud, Data Science, and Technology Consulting/Analyst roles
-- **Based in** West Bengal, India · **Languages:** Bengali (native), English, Hindi
+- **Based in** Greater Kolkata Area, West Bengal, India · **Languages:** Bengali (native), English, Hindi
 
 ## Technical toolkit
 
@@ -119,16 +119,16 @@ An academic information-security project exploring an ANN-inspired eight-node pr
 ### Web Development Intern — Smart Nuts and Bolts (SNB)
 *Remote · Tirupati | June 2023 – July 2023*
 
-- Developed an online learning platform using HTML, CSS, JavaScript, Django, and SQL-based data management.
-- Implemented user authentication and integrated payment-gateway functionality.
+- Built an e-learning platform end to end: Django and SQL backend with an HTML/CSS/JavaScript frontend.
+- Shipped user authentication and payment-gateway integration for secure transactions.
 - Designed data storage and retrieval workflows using SQL databases.
 
 ### Research Intern — Image Processing & Deep Learning
 *West Bengal State University, Kolkata | September 2022 – February 2023*
 
-- Prepared and organised a dataset of isolated Bengali characters for image processing and deep learning.
-- Performed data preprocessing, analysis, and image processing using Python.
-- Designed structured data-collection forms and collaborated with team members on research activities.
+- Curated and labelled a dataset of isolated Bengali characters for a deep-learning image-classification pipeline.
+- Built a Python preprocessing pipeline (normalisation, augmentation) feeding deep-learning models.
+- Co-designed a structured data-collection protocol used across the research team.
 
 ## Education
 
