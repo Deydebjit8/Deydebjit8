@@ -18,7 +18,8 @@ A Computer Science postgraduate from the **University of Calcutta**, building in
 I like taking a problem from first principles through implementation, evaluation, and deployment, while keeping the design explainable, maintainable, and technically grounded.
 
 - **Education:** M.Sc. Computer Science, University of Calcutta (2024–2026)
-- **Focus areas:** AI/ML, Deep Learning, Biomedical NLP, Knowledge Graphs and GNNs
+- **Focus areas:** AI/ML, Deep Learning, Computer Vision, Biomedical NLP, Knowledge Graphs and GNNs
+- **Academic work:** M.Sc. seminar on image caption generation with CNN-LSTM; B.Sc. group case study on Microsoft's cloud computing journey
 - **Development interests:** Python, backend systems, databases, APIs and cloud technologies
 - **Research interest:** explainable AI for clinical text and readmission-risk modelling
 - **Open to:** Software Developer, Software Engineer, AI/ML Engineer, Cloud, Data Science, and Technology Consulting/Analyst roles
@@ -33,11 +34,11 @@ I like taking a problem from first principles through implementation, evaluation
   </tr>
   <tr>
     <td><strong>AI &amp; Machine Learning</strong></td>
-    <td>Machine Learning · Scikit-learn · NumPy · Pandas · Matplotlib · OpenCV</td>
+    <td>Machine Learning · Scikit-learn · NumPy · Pandas · Matplotlib · OpenCV · Computer Vision · Image Captioning</td>
   </tr>
   <tr>
     <td><strong>Deep Learning</strong></td>
-    <td>Deep Learning · PyTorch · TensorFlow</td>
+    <td>Deep Learning · CNN · LSTM · PyTorch · TensorFlow</td>
   </tr>
   <tr>
     <td><strong>Biomedical NLP &amp; Graph AI</strong></td>
@@ -45,7 +46,7 @@ I like taking a problem from first principles through implementation, evaluation
   </tr>
   <tr>
     <td><strong>Web &amp; Backend</strong></td>
-    <td>HTML · CSS · Django · FastAPI · REST APIs · Microservices · React · TypeScript · Tailwind CSS</td>
+    <td>HTML · CSS · JavaScript · Django · FastAPI · REST APIs · React · TypeScript · Tailwind CSS</td>
   </tr>
   <tr>
     <td><strong>Databases</strong></td>
@@ -53,7 +54,7 @@ I like taking a problem from first principles through implementation, evaluation
   </tr>
   <tr>
     <td><strong>Cloud &amp; DevOps</strong></td>
-    <td>AWS · Azure · Docker · GitHub Actions (CI) · Git · GitHub</td>
+    <td>Docker · GitHub Actions (CI) · Git · GitHub · Cloud Computing, AWS and Azure (conceptual knowledge)</td>
   </tr>
   <tr>
     <td><strong>Tools &amp; Platforms</strong></td>
@@ -81,34 +82,35 @@ I like taking a problem from first principles through implementation, evaluation
 - Entity-importance-based explanations with a plain-English summary.
 - FastAPI backend and React frontend.
 
-**Reported evaluation metrics** (project report; MTSamples with heuristic proxy labels)
+**Reported evaluation metrics** (project report)
 
 | Component | Metric |
 |---|---:|
-| Named Entity Recognition | F1: 0.777 |
-| Entity Linking | Accuracy (Acc@1): 0.720 |
-| Relation Extraction | F1: 0.671 |
-| Readmission prediction | Test AUROC: 0.8037 |
+| Named Entity Recognition | F1: 0.777 (NCBI Disease) |
+| Entity Linking | Accuracy (Acc@1): 0.720 (manual check, n=40) |
+| Relation Extraction | F1: 0.671 (BC5CDR) |
+| Readmission prediction | Test AUROC: 0.8037 (MTSamples, heuristic proxy labels) |
+| Explanation coverage | 94.1% (reports with at least 3 named clinical entities) |
 
 **Technology:** Python · ClinicalBERT · scispaCy · MeSH · RxNorm · PyTorch · PyTorch Geometric · FastAPI · React · TypeScript · Tailwind CSS · MySQL · Docker
 
 [**View CHARTA repository →**](https://github.com/Deydebjit8/MSc-NLP-Project)
 
-> **Research note:** The metrics above use heuristic/proxy labels and are not clinically validated. CHARTA is an academic research prototype, not a production-ready medical decision-support tool. The repository can run with an untrained placeholder checkpoint for pipeline testing only; that placeholder is not a trained predictive model.
+> **Research note:** The readmission-risk result uses heuristic/proxy labels and is not clinically validated. CHARTA is an academic research prototype, not a production-ready medical decision-support tool. The repository can run with an untrained placeholder checkpoint for pipeline testing only; that placeholder is not a trained predictive model.
 
-### 2. ANN-Based Information Security System for Secure Data Transmission
+### 2. Information Security Using Artificial Neural Network (Survey and Implementation)
 
-An academic information-security project exploring an ANN-inspired eight-node processing architecture for symmetric-key encryption and decryption. B.Sc. (Hons.) final-year project (Jan–Apr 2024).
+A survey of ANN-based information-security techniques, with a Python implementation of a symmetric-key encryption/decryption heuristic as an eight-node feed-forward data flow. B.Sc. (Hons.) final-year project (Jan–Apr 2024).
 
 - Key generation.
-- XOR-based message transformation.
+- XOR and index-preserving rearrangement.
 - Eight-node processing workflow.
 - Encryption and decryption.
 - FastAPI backend with MySQL integration.
-- React and TypeScript interface.
-- Docker support and automated tests.
+- React, TypeScript and Tailwind client, plus a CLI.
+- pytest suite, Docker and GitHub Actions CI.
 
-**Technology:** Python · ANN concepts · Symmetric-key cryptography · FastAPI · SQLAlchemy · MySQL · React · TypeScript · Docker
+**Technology:** Python · ANN concepts · Symmetric-key cryptography · FastAPI · SQLAlchemy · MySQL · React · TypeScript · Tailwind CSS · pytest · Docker · GitHub Actions
 
 [**View ANN security project →**](https://github.com/Deydebjit8/Bsc_Ann_Cryptography_Project)
 
@@ -123,12 +125,10 @@ An academic information-security project exploring an ANN-inspired eight-node pr
 - Shipped user authentication and payment-gateway integration for secure transactions.
 - Designed data storage and retrieval workflows using SQL databases.
 
-### Research Intern — Image Processing & Deep Learning
+### Intern — Bangla Isolated Character Dataset
 *West Bengal State University, Kolkata | September 2022 – February 2023*
 
-- Curated and labelled a dataset of isolated Bengali characters for a deep-learning image-classification pipeline.
-- Built a Python preprocessing pipeline (normalisation, augmentation) feeding deep-learning models.
-- Co-designed a structured data-collection protocol used across the research team.
+- Prepared data collection forms and datasets of Bangla isolated characters.
 
 ## Education
 
@@ -141,10 +141,11 @@ An academic information-security project exploring an ANN-inspired eight-node pr
 
 ## Certifications & learning
 
+- **Quantum Computing in Biology workshop**, Ramakrishna Mission Vidyamandira (participation, 2026)
 - **IBM SkillsBuild** — From Learner to Builder: Become an AI Agent Architect (2025)
-- **Course on Computer Concepts (CCC)** — Grade A+ (2024)
+- **Course on Computer Concepts (CCC)**, Vedanta Foundation via RK Mission Training Centre — Grade A+ (2024)
 - **Spoken Tutorial Project, IIT Bombay** — Python 3.4.3, score 80% (2023)
-- **Red Hat Global Tech Summit** — Career Advancement through Red Hat Technologies and DevOps (2022)
+- **Red Hat Global Tech Summit** (participation) — Career Advancement through Red Hat Technologies and DevOps (2022)
 - **Anudip Foundation** — Accounting and Excel Expert, Grade B1 (2021)
 
 ## Current interests
