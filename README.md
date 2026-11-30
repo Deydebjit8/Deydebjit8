@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="assets/debjit-hero.svg" alt="Debjit Dey — Computer Science, AI/ML and Software Development" width="100%" />
+<img src="assets/debjit-hero.svg" alt="Debjit Dey — Computer Science postgraduate: AI/ML, Biomedical NLP and full-stack development" width="100%" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Deydebjit8-4169E1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deydebjit8)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-4169E1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debjit-dey-99987b278)
+[![GitHub](https://img.shields.io/badge/GitHub-Deydebjit8-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deydebjit8)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debjit-dey-99987b278)
+[![Email](https://img.shields.io/badge/Email-debjitdey631%40gmail.com-93C5FD?style=for-the-badge&logo=gmail&logoColor=0B1224)](mailto:debjitdey631@gmail.com)
 
 </div>
 
@@ -13,56 +14,55 @@
 
 ## About
 
-A Computer Science postgraduate from the **University of Calcutta**, building intelligent, explainable, and practical software systems through **AI/ML, biomedical NLP, graph learning, and software engineering**.
+I am a Computer Science postgraduate from the **University of Calcutta**. My academic and project work covers **machine learning, deep learning, biomedical NLP, knowledge graphs, graph neural networks and full-stack web development**.
 
-I like taking a problem from first principles through implementation, evaluation, and deployment, while keeping the design explainable, maintainable, and technically grounded.
+My final-year M.Sc. project, **CHARTA**, is an explainable clinical AI pipeline for hospital readmission-risk prediction. I like taking a problem from first principles through implementation and evaluation, and I try to keep the design explainable and the claims honest.
 
 - **Education:** M.Sc. Computer Science, University of Calcutta (2024–2026)
 - **Focus areas:** AI/ML, Deep Learning, Computer Vision, Biomedical NLP, Knowledge Graphs and GNNs
-- **Academic work:** M.Sc. seminar on image caption generation with CNN-LSTM; B.Sc. group case study on Microsoft's cloud computing journey
-- **Development interests:** Python, backend systems, databases, APIs and cloud technologies
+- **Development interests:** Python, backend systems, databases, REST APIs and cloud technologies
 - **Research interest:** explainable AI for clinical text and readmission-risk modelling
 - **Open to:** Software Developer, Software Engineer, AI/ML Engineer, Cloud, Data Science, and Technology Consulting/Analyst roles
-- **Based in** Greater Kolkata Area, West Bengal, India · **Languages:** Bengali (native), English, Hindi
+- **Based in** Bhatpara, West Bengal, India · **Languages:** Bengali (native), English, Hindi
 
 ## Technical toolkit
 
 <table>
   <tr>
-    <td><strong>Programming Languages</strong></td>
+    <td><strong>Programming</strong></td>
     <td>Python · C · C++ · Java · SQL · JavaScript</td>
   </tr>
   <tr>
-    <td><strong>AI &amp; Machine Learning</strong></td>
-    <td>Machine Learning · Scikit-learn · NumPy · Pandas · Matplotlib · OpenCV · Computer Vision · Image Captioning</td>
+    <td><strong>AI/ML &amp; Data Science</strong></td>
+    <td>Machine Learning · Deep Learning · Scikit-learn · NumPy · Pandas · Matplotlib · TensorFlow · PyTorch · OpenCV · Computer Vision · CNN · LSTM</td>
   </tr>
   <tr>
-    <td><strong>Deep Learning</strong></td>
-    <td>Deep Learning · CNN · LSTM · PyTorch · TensorFlow</td>
-  </tr>
-  <tr>
-    <td><strong>Biomedical NLP &amp; Graph AI</strong></td>
-    <td>Biomedical NLP · ClinicalBERT · scispaCy · NER · Entity Linking (MeSH, RxNorm) · Relation Extraction · Knowledge Graphs · Graph Neural Networks · PyTorch Geometric</td>
+    <td><strong>NLP &amp; Graph Technologies</strong></td>
+    <td>Biomedical NLP · ClinicalBERT · scispaCy · Named Entity Recognition · Entity Linking · Relation Extraction · Knowledge Graphs · Graph Neural Networks · PyTorch Geometric</td>
   </tr>
   <tr>
     <td><strong>Web &amp; Backend</strong></td>
-    <td>HTML · CSS · JavaScript · Django · FastAPI · REST APIs · React · TypeScript · Tailwind CSS</td>
+    <td>HTML · CSS · JavaScript · Django · FastAPI · React · TypeScript · Tailwind CSS</td>
   </tr>
   <tr>
-    <td><strong>Databases</strong></td>
-    <td>MySQL · MongoDB · SQLAlchemy</td>
+    <td><strong>Databases &amp; APIs</strong></td>
+    <td>MySQL · MongoDB · REST APIs</td>
   </tr>
   <tr>
-    <td><strong>Cloud &amp; DevOps</strong></td>
-    <td>Docker · GitHub Actions (CI) · Git · GitHub · Cloud Computing, AWS and Azure (conceptual knowledge)</td>
+    <td><strong>DevOps (project use)</strong></td>
+    <td>Docker · Git · GitHub · GitHub Actions (CI)</td>
   </tr>
   <tr>
-    <td><strong>Tools &amp; Platforms</strong></td>
-    <td>Jupyter Notebook · VS Code · Windows · Ubuntu · Fedora · Kali Linux</td>
+    <td><strong>Cloud (conceptual knowledge)</strong></td>
+    <td>Cloud Computing · Amazon Web Services (AWS) · Microsoft Azure</td>
   </tr>
   <tr>
-    <td><strong>Core Computer Science</strong></td>
+    <td><strong>CS Fundamentals</strong></td>
     <td>Data Structures &amp; Algorithms · OOP · DBMS · Operating Systems · Computer Networks · Software Development</td>
+  </tr>
+  <tr>
+    <td><strong>Tools &amp; OS</strong></td>
+    <td>Jupyter Notebook · VS Code · Windows · Ubuntu · Fedora · Kali Linux</td>
   </tr>
 </table>
 
@@ -70,42 +70,45 @@ I like taking a problem from first principles through implementation, evaluation
 
 ### 1. CHARTA — Clinical Healthcare AI Readmission Tracking and Assessment Framework
 
-**An explainable clinical AI framework for 30-day hospital readmission-risk assessment using biomedical NLP, ClinicalBERT, knowledge graphs, and graph neural networks.** M.Sc. final-year major project (Feb–Jun 2026).
+*M.Sc. final-year major project · Feb 2026 – Jun 2026 · with Shirshendu Sen · supervised by Sri Prabin Subba*
+
+**An explainable clinical AI framework for 30-day hospital readmission-risk prediction from unstructured clinical notes**, built on biomedical NLP, ClinicalBERT, knowledge graphs and graph neural networks.
 
 `Clinical Notes` → `Biomedical NLP` → `Entity Linking & Relations` → `Patient Knowledge Graph` → `GNN Risk Prediction & Explanation`
 
 - Clinical text preprocessing (encoding repair, abbreviation expansion, sentence segmentation).
-- Biomedical named entity recognition, with MeSH and RxNorm entity linking.
+- Biomedical named entity recognition with scispaCy, with MeSH and RxNorm entity linking.
 - Clinical relation extraction with ClinicalBERT.
 - Heterogeneous patient knowledge graphs built with PyTorch Geometric.
 - GraphSAGE-based readmission-risk prediction (ClinicalGraphSAGE).
 - Entity-importance-based explanations with a plain-English summary.
-- FastAPI backend and React frontend.
+- FastAPI backend and React frontend, containerised with Docker.
 
-**Reported evaluation metrics** (project report)
+**Reported evaluation results** (project report; each metric uses a different evaluation setup)
 
-| Component | Metric |
-|---|---:|
-| Named Entity Recognition | F1: 0.777 (NCBI Disease) |
-| Entity Linking | Accuracy (Acc@1): 0.720 (manual check, n=40) |
-| Relation Extraction | F1: 0.671 (BC5CDR) |
-| Readmission prediction | Test AUROC: 0.8037 (MTSamples, heuristic proxy labels) |
-| Explanation coverage | 94.1% (reports with at least 3 named clinical entities) |
+| Component | Result | Evaluation setup |
+|---|---:|---|
+| Named Entity Recognition | F1: 0.777 | NCBI Disease |
+| Relation Extraction | F1: 0.671 | BC5CDR |
+| Entity Linking | Acc@1: 0.720 | Manual check, n = 40 |
+| Readmission prediction | Test AUROC: 0.8037 | MTSamples, heuristic proxy labels |
+| Explanation coverage | 94.1% | Reports with at least 3 named clinical entities |
 
-**Technology:** Python · ClinicalBERT · scispaCy · MeSH · RxNorm · PyTorch · PyTorch Geometric · FastAPI · React · TypeScript · Tailwind CSS · MySQL · Docker
+**Technology:** Python · scispaCy · MeSH · RxNorm · ClinicalBERT · PyTorch · PyTorch Geometric · FastAPI · React · TypeScript · Tailwind CSS · MySQL · Docker
 
 [**View CHARTA repository →**](https://github.com/Deydebjit8/MSc-NLP-Project)
 
-> **Research note:** The readmission-risk result uses heuristic/proxy labels and is not clinically validated. CHARTA is an academic research prototype, not a production-ready medical decision-support tool. The repository can run with an untrained placeholder checkpoint for pipeline testing only; that placeholder is not a trained predictive model.
+> **Research limitation:** CHARTA uses open-access data (MTSamples and OpenI IU-XRay, as documented in the report). MTSamples has no verified readmission outcomes, so the readmission labels are heuristic proxies generated from document metadata. CHARTA is an academic research prototype, not a clinically validated medical prediction system. The repository can run with an untrained placeholder checkpoint for pipeline testing only; that placeholder is not a trained predictive model.
 
 ### 2. Information Security Using Artificial Neural Network (Survey and Implementation)
 
-A survey of ANN-based information-security techniques, with a Python implementation of a symmetric-key encryption/decryption heuristic as an eight-node feed-forward data flow. B.Sc. (Hons.) final-year project (Jan–Apr 2024).
+*B.Sc. (Hons.) final-year group project · Jan 2024 – Apr 2024 · with Arka Maity and Shouvik Sarkar · supervised by Dr. Soumya Paul*
+
+A survey of ANN-based information-security techniques, with a Python implementation of a symmetric-key encryption/decryption heuristic organised as an eight-node feed-forward data flow.
 
 - Key generation.
 - XOR and index-preserving rearrangement.
-- Eight-node processing workflow.
-- Encryption and decryption.
+- Eight-node processing workflow for encryption and decryption.
 - FastAPI backend with MySQL integration.
 - React, TypeScript and Tailwind client, plus a CLI.
 - pytest suite, Docker and GitHub Actions CI.
@@ -114,21 +117,40 @@ A survey of ANN-based information-security techniques, with a Python implementat
 
 [**View ANN security project →**](https://github.com/Deydebjit8/Bsc_Ann_Cryptography_Project)
 
-> **Security note:** This is an educational prototype, not production-grade cryptography. Its message-derived repeating-XOR approach provides no modern cryptographic security, authentication, or integrity protection. Do not use it to protect real or sensitive data.
+> **Security limitation:** This is an educational prototype, not production cryptography. It has no learning step and no authentication, and its message-derived repeating-XOR approach provides no modern cryptographic security or integrity protection. Do not use it to protect real or sensitive data.
+
+## Academic seminars and technical presentations
+
+These are academic work, kept separate from the implemented projects above.
+
+### Image Caption Generation Using CNN–LSTM Architecture
+*Individual M.Sc. seminar and presentation · Semester III · Paper CSMP306 · Asutosh College, University of Calcutta · supervised by Sri Prabin Subba*
+
+A written seminar report and slide presentation on the CNN–LSTM encoder–decoder approach to image captioning: CNN-based image feature extraction, LSTM-based sequential caption generation, word embeddings, tokenization, softmax, teacher forcing, cross-entropy loss and beam search, the Flickr8k, Flickr30k and MS COCO datasets, and BLEU, METEOR and CIDEr evaluation.
+
+*Scope: a literature and concepts seminar. It is not a deployed product, a trained implementation or a benchmark result.*
+
+### A Case Study on Microsoft's Cloud Computing Journey
+*Group case study and presentation · B.Sc. (Hons.) Computer Science, Ramakrishna Mission Vivekananda Centenary College*
+
+An academic exploration of cloud computing fundamentals and Microsoft's cloud portfolio: Azure, IaaS, PaaS and SaaS, Microsoft 365 and Dynamics 365, Azure data and AI services (Data Lake Storage, Databricks, Synapse Analytics, Azure AI), operations and resilience services (Azure Monitor, Logic Apps, Site Recovery), hybrid and multi-cloud concepts with Azure Arc, and scalability, security and governance.
+
+*Scope: academic study of cloud concepts. It is not hands-on cloud deployment or architecture experience.*
 
 ## Experience
 
 ### Web Development Intern — Smart Nuts and Bolts (SNB)
-*Remote · Tirupati | June 2023 – July 2023*
+*Remote · Tirupati, Andhra Pradesh | June 2023 – July 2023*
 
-- Built an e-learning platform end to end: Django and SQL backend with an HTML/CSS/JavaScript frontend.
-- Shipped user authentication and payment-gateway integration for secure transactions.
+- Developed an online learning platform using HTML, CSS, JavaScript, Django and SQL-based data management.
+- Implemented user authentication and integrated payment-gateway functionality for secure transactions.
 - Designed data storage and retrieval workflows using SQL databases.
 
 ### Intern — Bangla Isolated Character Dataset
 *West Bengal State University, Kolkata | September 2022 – February 2023*
 
 - Prepared data collection forms and datasets of Bangla isolated characters.
+- Collaborated with team members during data collection and research activities.
 
 ## Education
 
@@ -139,14 +161,17 @@ A survey of ANN-based information-security techniques, with a Python implementat
 | Higher Secondary | Bhatpara Amarkrishna Pathsala | 2021 | 74.50% |
 | Secondary | Bhatpara Amarkrishna Pathsala | 2019 | 70.30% |
 
-## Certifications & learning
+## Certifications
 
-- **Quantum Computing in Biology workshop**, Ramakrishna Mission Vidyamandira (participation, 2026)
 - **IBM SkillsBuild** — From Learner to Builder: Become an AI Agent Architect (2025)
 - **Course on Computer Concepts (CCC)**, Vedanta Foundation via RK Mission Training Centre — Grade A+ (2024)
 - **Spoken Tutorial Project, IIT Bombay** — Python 3.4.3, score 80% (2023)
 - **Red Hat Global Tech Summit** (participation) — Career Advancement through Red Hat Technologies and DevOps (2022)
-- **Anudip Foundation** — Accounting and Excel Expert, Grade B1 (2021)
+- **Anudip Foundation** — Certificate in Accounting and Excel Expert, Grade B1 (2021)
+
+## Workshops and academic activities
+
+- **Workshop on Quantum Computing in Biology** — Ramakrishna Mission Vidyamandira (participation, 2026)
 
 ## Current interests
 
@@ -162,6 +187,7 @@ Interested in connecting with people working across **software engineering, AI/M
 
 - LinkedIn: [debjit-dey-99987b278](https://www.linkedin.com/in/debjit-dey-99987b278)
 - GitHub: [Deydebjit8](https://github.com/Deydebjit8)
+- Email: [debjitdey631@gmail.com](mailto:debjitdey631@gmail.com)
 
 <div align="center">
 
