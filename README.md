@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="assets/debjit-hero.svg" alt="Debjit Dey — Computer Science postgraduate: AI/ML, Biomedical NLP and full-stack development" width="100%" />
 
@@ -190,15 +190,8 @@ Contributed to the development of a Django-based online learning platform for ma
 
 ## GitHub activity
 
-<div align="center">
+Browse the [public repositories](https://github.com/Deydebjit8?tab=repositories) and recent project updates on my [GitHub profile](https://github.com/Deydebjit8). I keep this section link-based rather than relying on third-party activity-statistics images.
 
-<a href="https://github.com/Deydebjit8?tab=repositories">
-  <img height="170" alt="Most used programming languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deydebjit8&layout=compact&hide_border=true&bg_color=0B1224&title_color=3B82F6&text_color=EAF2FF" />
-</a>
-
-</div>
-
-The live contribution calendar and repository activity are available directly on my [GitHub profile](https://github.com/Deydebjit8).
 ## Contact and professional links
 
 Interested in connecting with people working across **software engineering, AI/ML, NLP, graph learning, and applied research**.
