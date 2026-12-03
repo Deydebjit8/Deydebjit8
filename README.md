@@ -151,10 +151,15 @@ An academic exploration of cloud computing fundamentals and Microsoft's cloud po
 ### Web Development Intern — Smart Nuts and Bolts (SNB)
 *Remote · Tirupati, Andhra Pradesh | June 2023 – July 2023*
 
-- Developed an online learning platform using HTML, CSS, JavaScript, Django and SQL-based data management.
-- Implemented user authentication and integrated payment-gateway functionality for secure transactions.
-- Designed data storage and retrieval workflows using SQL databases.
-- **Project repository:** [Internship Platform](https://github.com/Deydebjit8/Internship-Platform) — the repository for this internship work.
+Contributed to the development of a Django-based online learning platform for managing courses and student learning activities.
+
+- Developed web application features using **Python, Django, HTML, CSS and JavaScript**.
+- Worked on student account and authentication flows, supporting secure access to the platform.
+- Implemented and refined course-related workflows, including course listings, student enrolments and access to recorded lecture content.
+- Worked with relational SQL data models and database operations to store and retrieve course, student and enrolment information.
+- Contributed to interactive learning features, including live-class/chat components and student feedback.
+- Integrated optional **Razorpay** checkout functionality for payment processing.
+- **Project repository:** [Internship Platform](https://github.com/Deydebjit8/Internship-Platform) — source code and setup documentation for this internship project.
 
 ### Intern — Bangla Isolated Character Dataset
 *West Bengal State University, Kolkata | September 2022 – February 2023*
