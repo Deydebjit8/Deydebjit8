@@ -151,15 +151,15 @@ An academic exploration of cloud computing fundamentals and Microsoft's cloud po
 ### Web Development Intern — Smart Nuts and Bolts (SNB)
 *Remote · Tirupati, Andhra Pradesh | June 2023 – July 2023*
 
-Contributed to the development of a Django-based online learning platform for managing courses and student learning activities.
+Worked on an online learning platform built with **Python and Django**, contributing to its student, course and learning workflows.
 
-- Developed web application features using **Python, Django, HTML, CSS and JavaScript**.
-- Worked on student account and authentication flows, supporting secure access to the platform.
-- Implemented and refined course-related workflows, including course listings, student enrolments and access to recorded lecture content.
-- Worked with relational SQL data models and database operations to store and retrieve course, student and enrolment information.
-- Contributed to interactive learning features, including live-class/chat components and student feedback.
-- Integrated optional **Razorpay** checkout functionality for payment processing.
-- **Project repository:** [Internship Platform](https://github.com/Deydebjit8/Internship-Platform) — source code and setup documentation for this internship project.
+- Developed and refined web application features using **Python, Django, HTML, CSS and JavaScript**.
+- Contributed to student registration, login and authentication, along with course listings and enrolment workflows.
+- Worked on recorded-lecture access and interactive learning features, including live-class/chat functionality using **Django Channels**.
+- Implemented and worked with SQL database operations for student, course and enrolment data; the project supports SQLite and optional MySQL configuration.
+- Contributed to student feedback functionality and optional **Razorpay** checkout integration (test credentials required).
+
+**Internship project:** [Online Learning Platform — Internship Platform](https://github.com/Deydebjit8/Internship-Platform) · View the source code and setup instructions.
 
 ### Intern — Bangla Isolated Character Dataset
 *West Bengal State University, Kolkata | September 2022 – February 2023*
