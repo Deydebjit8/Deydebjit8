@@ -184,12 +184,15 @@ An academic exploration of cloud computing fundamentals and Microsoft's cloud po
 
 ## GitHub activity
 
-**Languages and technologies represented across my projects**
+<div align="center">
 
-Python · C · C++ · Java · SQL · JavaScript · TypeScript
+<a href="https://github.com/Deydebjit8?tab=repositories">
+  <img height="170" alt="Most used programming languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deydebjit8&layout=compact&hide_border=true&bg_color=0B1224&title_color=3B82F6&text_color=EAF2FF" />
+</a>
 
-For the current repository-level language breakdown, see GitHub's native [Languages view](https://github.com/Deydebjit8?tab=repositories). I have intentionally removed the live language-statistics image: it depended on an external service and could fail independently of GitHub. This section is a manually maintained technology overview, not an automatically calculated usage ranking.
+</div>
 
+The live contribution calendar and repository activity are available directly on my [GitHub profile](https://github.com/Deydebjit8).
 ## Contact and professional links
 
 Interested in connecting with people working across **software engineering, AI/ML, NLP, graph learning, and applied research**.
