@@ -182,14 +182,17 @@ An academic exploration of cloud computing fundamentals and Microsoft's cloud po
 
 - **Workshop on Quantum Computing in Biology** — Ramakrishna Mission Vidyamandira (participation, 2026)
 
-## GitHub statistics
+## GitHub activity
 
 <div align="center">
 
-<img height="170" alt="Debjit Dey GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Deydebjit8&show_icons=true&hide_border=true&bg_color=0B1224&title_color=3B82F6&text_color=EAF2FF&icon_color=2563EB&ring_color=2563EB" />
-<img height="170" alt="Debjit Dey top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deydebjit8&layout=compact&hide_border=true&bg_color=0B1224&title_color=3B82F6&text_color=EAF2FF" />
+<a href="https://github.com/Deydebjit8?tab=repositories">
+  <img height="170" alt="Most used programming languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deydebjit8&layout=compact&hide_border=true&bg_color=0B1224&title_color=3B82F6&text_color=EAF2FF" />
+</a>
 
 </div>
+
+The live contribution calendar and repository activity are available directly on my [GitHub profile](https://github.com/Deydebjit8). The previous aggregate statistics card has been removed because it relied on a shared third-party endpoint that can be rate-limited or unavailable. This keeps the profile free of broken-image placeholders.
 
 ## Contact and professional links
 
