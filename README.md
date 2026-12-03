@@ -109,24 +109,7 @@ My final-year M.Sc. project, **CHARTA**, is an explainable clinical AI pipeline 
 
 > **Research limitation:** CHARTA uses open-access data (MTSamples and OpenI IU-XRay, as documented in the report). MTSamples has no verified readmission outcomes, so the readmission labels are heuristic proxies generated from document metadata. CHARTA is an academic research prototype, not a clinically validated medical prediction system. The repository can run with an untrained placeholder checkpoint for pipeline testing only; that placeholder is not a trained predictive model.
 
-### 2. Internship Platform — Django Web Application
-
-*Full-stack web development project · Python / Django · SQL database*
-
-A Django-based internship platform developed as a practical web application. The project is being prepared for reliable local execution and deployment, with development and troubleshooting carried out in VS Code and database integration planned around the local XAMPP SQL environment.
-
-- Django application structure and URL/view-based request handling.
-- Python environment and dependency compatibility work.
-- SQL database configuration and integration.
-- Local development and runtime validation in VS Code.
-
-**Technology:** Python · Django · SQL · HTML · CSS · JavaScript
-
-[**View Internship Platform repository →**](https://github.com/Deydebjit8/Internship-Platform)
-
-> **Project status:** The repository is linked here, but its contents were not yet readable through GitHub when this profile update was prepared. Feature-level details should be expanded after the project files and README are pushed.
-
-### 3. Information Security Using Artificial Neural Network (Survey and Implementation)
+### 2. Information Security Using Artificial Neural Network (Survey and Implementation)
 
 *B.Sc. (Hons.) final-year group project · Jan 2024 – Apr 2024 · with Arka Maity and Shouvik Sarkar · supervised by Dr. Soumya Paul*
 
@@ -171,6 +154,7 @@ An academic exploration of cloud computing fundamentals and Microsoft's cloud po
 - Developed an online learning platform using HTML, CSS, JavaScript, Django and SQL-based data management.
 - Implemented user authentication and integrated payment-gateway functionality for secure transactions.
 - Designed data storage and retrieval workflows using SQL databases.
+- **Project repository:** [Internship Platform](https://github.com/Deydebjit8/Internship-Platform) — the repository for this internship work.
 
 ### Intern — Bangla Isolated Character Dataset
 *West Bengal State University, Kolkata | September 2022 – February 2023*
