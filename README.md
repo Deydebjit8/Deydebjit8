@@ -193,6 +193,24 @@ An academic exploration of cloud computing fundamentals and Microsoft's cloud po
 </div>
 
 The live contribution calendar and repository activity are available directly on my [GitHub profile](https://github.com/Deydebjit8).
+## Developer Network
+
+<div align="center">
+
+**Friends & fellow developers**
+
+<a href="https://github.com/subhrapratim07"><img src="https://img.shields.io/badge/subhrapratim07-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="subhrapratim07 GitHub profile" /></a>
+<a href="https://github.com/Bipasha1003"><img src="https://img.shields.io/badge/Bipasha1003-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Bipasha1003 GitHub profile" /></a>
+<a href="https://github.com/Malay-M"><img src="https://img.shields.io/badge/Malay--M-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Malay-M GitHub profile" /></a>
+
+<a href="https://github.com/19-12-2004"><img src="https://img.shields.io/badge/19--12--2004-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="19-12-2004 GitHub profile" /></a>
+<a href="https://github.com/shirshendu-sen"><img src="https://img.shields.io/badge/shirshendu--sen-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="shirshendu-sen GitHub profile" /></a>
+<a href="https://github.com/Souvik-Bhattacharya"><img src="https://img.shields.io/badge/Souvik--Bhattacharya-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Souvik-Bhattacharya GitHub profile" /></a>
+
+</div>
+
+A small circle of developers sharing ideas, learning, and building through code.
+
 ## Contact and professional links
 
 Interested in connecting with people working across **software engineering, AI/ML, NLP, graph learning, and applied research**.
