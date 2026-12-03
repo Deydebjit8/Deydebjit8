@@ -17,9 +17,9 @@
 
 ## About
 
-I am a Computer Science postgraduate from the **University of Calcutta**. My academic and project work covers **machine learning, deep learning, biomedical NLP, knowledge graphs, graph neural networks and full-stack web development**.
+I completed my M.Sc. in Computer Science at the **University of Calcutta** in 2026. Most of my recent work has been in Python, machine learning, biomedical NLP, knowledge graphs and web development.
 
-My final-year M.Sc. project, **CHARTA**, is an explainable clinical AI pipeline for hospital readmission-risk prediction. I like taking a problem from first principles through implementation and evaluation, and I try to keep the design explainable and the claims honest.
+For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes clinical notes and explores graph-based readmission-risk prediction. I also worked on a Django online-learning platform during my SNB internship. Both projects are linked below, with their scope and limitations described alongside the implementation.
 
 ## Current focus and career interests
 
@@ -151,13 +151,13 @@ An academic exploration of cloud computing fundamentals and Microsoft's cloud po
 ### Web Development Intern — Smart Nuts and Bolts (SNB)
 *Remote · Tirupati, Andhra Pradesh | June 2023 – July 2023*
 
-Worked on an online learning platform built with **Python and Django**, contributing to its student, course and learning workflows.
+During my remote internship, I worked on an online learning platform built with **Python and Django**.
 
-- Developed and refined web application features using **Python, Django, HTML, CSS and JavaScript**.
-- Contributed to student registration, login and authentication, along with course listings and enrolment workflows.
-- Worked on recorded-lecture access and interactive learning features, including live-class/chat functionality using **Django Channels**.
-- Implemented and worked with SQL database operations for student, course and enrolment data; the project supports SQLite and optional MySQL configuration.
-- Contributed to student feedback functionality and optional **Razorpay** checkout integration (test credentials required).
+- Developed web features with **Python, Django, HTML, CSS and JavaScript**.
+- Worked on student registration, login, authentication, course listings and enrolment.
+- Helped build out recorded-lecture access, student feedback and live-class/chat features using **Django Channels**.
+- Used SQL operations for student, course and enrolment data. The project runs with SQLite and can be configured for MySQL.
+- Worked on the optional **Razorpay** checkout flow; payment testing requires test credentials.
 
 **Internship project:** [Online Learning Platform — Internship Platform](https://github.com/Deydebjit8/Internship-Platform) · View the source code and setup instructions.
 
