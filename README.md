@@ -4,7 +4,10 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Deydebjit8-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deydebjit8)
+**AI/ML · Python · Deep Learning · Biomedical NLP · Knowledge Graphs · GNNs**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deydebjit8.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-Deydebjit8-1D4ED8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deydebjit8)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debjit-dey-99987b278)
 [![Email](https://img.shields.io/badge/Email-debjitdey631%40gmail.com-3B82F6?style=for-the-badge&logo=gmail&logoColor=EAF2FF)](mailto:debjitdey631@gmail.com)
 
