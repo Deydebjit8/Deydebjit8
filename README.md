@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="assets/debjit-hero.svg" alt="Debjit Dey — Computer Science postgraduate: AI/ML, Biomedical NLP and full-stack development" width="100%" />
 
@@ -41,7 +41,7 @@ For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes c
   </tr>
   <tr>
     <td><strong>AI/ML &amp; Data Science</strong></td>
-    <td>Machine Learning · Deep Learning · Scikit-learn · NumPy · Pandas · Matplotlib · TensorFlow · PyTorch · OpenCV · Computer Vision · CNN · LSTM</td>
+    <td>Machine Learning · Deep Learning · Scikit-learn · NumPy · Pandas · Matplotlib · TensorFlow · PyTorch · OpenCV · Computer Vision · CNN · LSTM · Image Captioning</td>
   </tr>
   <tr>
     <td><strong>NLP &amp; Graph Technologies</strong></td>
@@ -95,13 +95,11 @@ For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes c
 
 **Reported evaluation results** (project report; each metric uses a different evaluation setup)
 
-| Component | Result | Evaluation setup |
-|---|---:|---|
-| Named Entity Recognition | F1: 0.777 | NCBI Disease |
-| Relation Extraction | F1: 0.671 | BC5CDR |
-| Entity Linking | Acc@1: 0.720 | Manual check, n = 40 |
-| Readmission prediction | Test AUROC: 0.8037 | MTSamples, heuristic proxy labels |
-| Explanation coverage | 94.1% | Reports with at least 3 named clinical entities |
+- **Named Entity Recognition:** F1 0.777 (NCBI Disease)
+- **Relation Extraction:** F1 0.671 (BC5CDR)
+- **Entity Linking:** Acc@1 0.720 (manual check, n = 40)
+- **Readmission prediction:** test AUROC 0.8037 (MTSamples, heuristic proxy labels)
+- **Explanation coverage:** 94.1% (reports with at least 3 named clinical entities)
 
 **Technology:** Python · scispaCy · MeSH · RxNorm · ClinicalBERT · PyTorch · PyTorch Geometric · FastAPI · React · TypeScript · Tailwind CSS · MySQL · Docker
 
@@ -169,12 +167,10 @@ During my remote internship, I worked on an online learning platform built with 
 
 ## Education
 
-| Qualification | Institution | Period | Result |
-|---|---|---:|---:|
-| M.Sc. Computer Science | University of Calcutta | 2024–2026 | CGPA: 6.453 |
-| B.Sc. (Hons.) Computer Science | Ramakrishna Mission Vivekananda Centenary College | 2021–2024 | CGPA: 7.97 |
-| Higher Secondary | Bhatpara Amarkrishna Pathsala | 2021 | 74.50% |
-| Secondary | Bhatpara Amarkrishna Pathsala | 2019 | 70.30% |
+- **M.Sc. Computer Science** — University of Calcutta · 2024–2026 · CGPA 6.453
+- **B.Sc. (Hons.) Computer Science** — Ramakrishna Mission Vivekananda Centenary College · 2021–2024 · CGPA 7.97
+- **Higher Secondary** — Bhatpara Amarkrishna Pathsala · 2021 · 74.50%
+- **Secondary** — Bhatpara Amarkrishna Pathsala · 2019 · 70.30%
 
 ## Certifications and professional learning
 
