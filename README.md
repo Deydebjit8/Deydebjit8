@@ -19,7 +19,7 @@
 
 I completed my M.Sc. in Computer Science at the **University of Calcutta** in 2026. Most of my recent work has been in Python, machine learning, biomedical NLP, knowledge graphs and web development.
 
-For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes clinical notes and explores graph-based readmission-risk prediction. I also worked on a Django online-learning platform during my SNB internship. Both projects are linked below, with their scope and limitations described alongside the implementation.
+For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes clinical notes and explores graph-based readmission-risk prediction. I also developed a Django online-learning platform during my SNB internship. Both projects are linked below, with their scope and limitations described alongside the implementation.
 
 ## Current focus and career interests
 
@@ -151,11 +151,11 @@ An academic exploration of cloud computing fundamentals and Microsoft's cloud po
 ### Web Development Intern — Smart Nuts and Bolts (SNB)
 *Remote · Tirupati, Andhra Pradesh | June 2023 – July 2023*
 
-During my remote internship, I worked on an online learning platform built with **Python and Django**.
+During my remote internship, I developed an online learning platform using **Python and Django**.
 
 - Developed web features with **Python, Django, HTML, CSS and JavaScript**.
-- Worked on student registration, login, authentication, course listings and enrolment.
-- Helped build out recorded-lecture access, student feedback and live-class/chat features using **Django Channels**.
+- Implemented student registration, login, authentication, course listings and enrolment.
+- Contributed to recorded-lecture access, student feedback and live-class/chat features using **Django Channels**.
 - Used SQL operations for student, course and enrolment data. The project runs with SQLite and can be configured for MySQL.
 - Worked on the optional **Razorpay** checkout flow; payment testing requires test credentials.
 
