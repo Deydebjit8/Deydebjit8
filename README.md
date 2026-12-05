@@ -24,10 +24,10 @@ For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes c
 ## Current focus and career interests
 
 - **Education:** M.Sc. Computer Science, University of Calcutta (2024–2026)
-- **Focus areas:** AI/ML, Deep Learning, Computer Vision, Biomedical NLP, Knowledge Graphs and GNNs
+- **Focus areas:** Software Development, Machine Learning, Deep Learning, Biomedical NLP, Knowledge Graphs, Graph Neural Networks and Full-Stack Web Development
 - **Development interests:** Python, backend systems, databases, REST APIs and cloud technologies
 - **Research interest:** explainable AI for clinical text and readmission-risk modelling
-- **Open to:** Software Developer, Software Engineer, AI/ML Engineer, Cloud, Data Science, and Technology Consulting/Analyst roles
+- **Open to:** entry-level Software Developer/Engineer, AI/ML, Data Science, Cloud and Technology Analyst roles
 - **Based in** Bhatpara, West Bengal, India · **Languages:** Bengali (native), English, Hindi
 
 **Interests:** explainable and trustworthy AI · biomedical language models and clinical NLP · knowledge-graph construction and graph representation learning · applied machine learning and model evaluation · reliable APIs, containerisation and deployment.
@@ -37,7 +37,7 @@ For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes c
 <table>
   <tr>
     <td><strong>Programming</strong></td>
-    <td>Python · C · C++ · Java · SQL · JavaScript</td>
+    <td>Python · C · C++ · Java · SQL</td>
   </tr>
   <tr>
     <td><strong>AI/ML &amp; Data Science</strong></td>
@@ -65,7 +65,7 @@ For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes c
   </tr>
   <tr>
     <td><strong>CS Fundamentals</strong></td>
-    <td>Data Structures &amp; Algorithms · OOP · DBMS · Operating Systems · Computer Networks · Software Development</td>
+    <td>Data Structures &amp; Algorithms · OOP · DBMS · Operating Systems · Computer Networks</td>
   </tr>
   <tr>
     <td><strong>Tools &amp; OS</strong></td>
@@ -83,7 +83,7 @@ For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes c
 
 **Pipeline at a glance**
 
-`Clinical Notes` → `Biomedical NLP` → `Entity Linking & Relations` → `Patient Knowledge Graph` → `GNN Risk Prediction & Explanation`
+`Text Preprocessing` → `NLP Extraction` → `Patient Knowledge Graph` → `Readmission Risk` → `Explainable Output`
 
 - Clinical text preprocessing (encoding repair, abbreviation expansion, sentence segmentation).
 - Biomedical named entity recognition with scispaCy, with MeSH and RxNorm entity linking.
@@ -98,7 +98,7 @@ For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes c
 | Component | Result | Evaluation setup |
 |---|---:|---|
 | Named Entity Recognition | F1: 0.777 | NCBI Disease |
-| Relation Extraction | F1: 0.671 | BC5CDR |
+| Relation Extraction | Micro-F1: 0.671 | BC5CDR |
 | Entity Linking | Acc@1: 0.720 | Manual check, n = 40 |
 | Readmission prediction | Test AUROC: 0.8037 | MTSamples, heuristic proxy labels |
 | Explanation coverage | 94.1% | Reports with at least 3 named clinical entities |
@@ -113,7 +113,7 @@ For my M.Sc. project, **CHARTA**, I built a five-layer pipeline that processes c
 
 *B.Sc. (Hons.) final-year group project · Jan 2024 – Apr 2024 · with Arka Maity and Shouvik Sarkar · supervised by Dr. Soumya Paul*
 
-A survey of ANN-based information-security techniques, with a Python implementation of a symmetric-key encryption/decryption heuristic organised as an eight-node feed-forward data flow.
+A survey of ANN-based information-security techniques, with a Python implementation of a symmetric-key encryption/decryption heuristic organised as an eight-node fixed data flow.
 
 - Key generation.
 - XOR and index-preserving rearrangement.
